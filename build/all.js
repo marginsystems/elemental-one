@@ -78,7 +78,7 @@
         };
         var font = {
             style: {
-                font: '18px "minecraftiaregular"',
+                font: '24px "pixelifysans"',
                 fill: "slategray",
                 align: "center"
             }
@@ -413,7 +413,7 @@
                         y: 725,
                         msg: 'Grab a powergem with the "Z" key.\nThen use the spacebar to unleash your element!',
                         style: {
-                            font: '18px "minecraftiaregular"',
+                            font: '24px "pixelifysans"',
                             fill: "#2c2c2c",
                             align: "center"
                         }
@@ -738,13 +738,13 @@
                     menubackground = game.add.sprite(0, 0, "menubackground");
                     menubackground.alpha = 0;
                     logo = game.add.text(game.world.centerX, game.world.centerY - 150, "ELEMENTAL ONE", {
-                        font: '45px "minecraftiaregular"',
+                        font: '60px "pixelifysans"',
                         fill: "slategray",
                         align: "center"
                     });
                     logo.anchor.setTo(.5, .5);
                     var startText = game.add.text(game.world.centerX, game.world.centerY + 200, "press enter", {
-                        font: '25px "minecraftiaregular"',
+                        font: '33px "pixelifysans"',
                         fill: "black",
                         align: "center"
                     });
@@ -1032,7 +1032,7 @@
                     isDone = true;
                     game.stage.backgroundColor = "black";
                     var youwin = game.add.text(game.camera.view.x + game.camera.view.width / 2, game.camera.view.y + game.camera.view.height / 2, "YOU WIN!", {
-                        font: '45px "minecraftiaregular"',
+                        font: '60px "pixelifysans"',
                         fill: "white",
                         align: "center"
                     });
@@ -1043,7 +1043,7 @@
                     }, 2e3, Phaser.Easing.Quadratic.Out, true);
                     tween.onComplete.addOnce(function() {
                         var theend = game.add.text(game.camera.view.x + game.camera.view.width / 2, game.camera.view.y + game.camera.view.height / 2 + 60, "THE END", {
-                            font: '25px "minecraftiaregular"',
+                            font: '33px "pixelifysans"',
                             fill: "white",
                             align: "center"
                         });

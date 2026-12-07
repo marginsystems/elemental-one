@@ -17,5 +17,6 @@ Organized by asset:
   Licenses: CC-BY-SA 3.0, GPL 3.0, GPL 2.0
 - `assets/sounds/pickup.wav` made by `p0ss`, taken from OpenGameArt.
   Licenses: CC-BY-SA 3.0, GPL 3.0, GPL 2.0
-- `assets/fonts/minecraftia-webfont.*` made by `Andrew Tyler`, from `http://www.andrewtyler.net/`.
-  License: "Free for personal use"
+- `assets/fonts/PixelifySans.ttf` made by The Pixelify Sans Project Authors, from
+  `https://github.com/eifetx/Pixelify-Sans`.
+  License: SIL Open Font License 1.1 (`assets/fonts/OFL.txt`)

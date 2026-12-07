@@ -80,14 +80,14 @@ function boot() {
             menubackground.alpha = 0;
 
             logo = game.add.text(game.world.centerX, game.world.centerY - 150, 'ELEMENTAL ONE', {
-                font: '45px "minecraftiaregular"',
+                font: '60px "pixelifysans"',
                 fill: 'slategray',
                 align: 'center'
             });
             logo.anchor.setTo(0.5, 0.5);
 
             var startText = game.add.text(game.world.centerX, game.world.centerY + 200, 'press enter', {
-                font: '25px "minecraftiaregular"',
+                font: '33px "pixelifysans"',
                 fill: 'black',
                 align: 'center'
             });
@@ -432,7 +432,7 @@ function update() {
                 game.camera.view.y + game.camera.view.height / 2,
                 'YOU WIN!',
                 {
-                    font: '45px "minecraftiaregular"',
+                    font: '60px "pixelifysans"',
                     fill: 'white',
                     align: 'center'
                 }
@@ -448,7 +448,7 @@ function update() {
                     game.camera.view.y + game.camera.view.height / 2 + 60,
                     'THE END',
                     {
-                        font: '25px "minecraftiaregular"',
+                        font: '33px "pixelifysans"',
                         fill: 'white',
                         align: 'center'
                     }

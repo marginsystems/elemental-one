@@ -29,7 +29,7 @@ var checkCollideParticlePowerblock = function(particle, block) {
 
 var font = {
     style: {
-        font: '18px "minecraftiaregular"',
+        font: '24px "pixelifysans"',
         fill: 'slategray',
         align: 'center'
     }
@@ -331,7 +331,7 @@ module.exports = {
                     y: 725,
                     msg: 'Grab a powergem with the "Z" key.\nThen use the spacebar to unleash your element!',
                     style: {
-                        font: '18px "minecraftiaregular"',
+                        font: '24px "pixelifysans"',
                         fill: '#2c2c2c',
                         align: 'center'
                     }
